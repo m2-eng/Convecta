@@ -1,0 +1,1342 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "cf381ae4-9724-4729-afae-7d259ff06f70")
+	(paper "A4")
+	(title_block
+		(title "Convecta")
+		(date "2025-12-18")
+		(rev "0")
+	)
+	(lib_symbols
+		(symbol "Connector:Conn_01x10_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x10_Pin"
+				(at 0 -15.24 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x10, script generated"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x10_Pin_1_1"
+				(rectangle
+					(start 0.8636 10.287)
+					(end 0 10.033)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 7.747)
+					(end 0 7.493)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -10.033)
+					(end 0 -10.287)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -12.573)
+					(end 0 -12.827)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 10.16) (xy 0.8636 10.16)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 7.62) (xy 0.8636 7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 5.08) (xy 0.8636 5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0.8636 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -5.08) (xy 0.8636 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -7.62) (xy 0.8636 -7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -10.16) (xy 0.8636 -10.16)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -12.7) (xy 0.8636 -12.7)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 10.16 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 7.62 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 5.08 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -5.08 180)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -7.62 180)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -10.16 180)
+					(length 3.81)
+					(name "Pin_9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -12.7 180)
+					(length 3.81)
+					(name "Pin_10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "ARGB"
+		(exclude_from_sim no)
+		(at 68.58 50.292 0)
+		(effects
+			(font
+				(face "Calibri")
+				(size 2 2)
+				(bold yes)
+				(color 67 171 0 1)
+			)
+		)
+		(uuid "167b890b-0aee-4682-b8bb-1436e714cac7")
+	)
+	(text "bus"
+		(exclude_from_sim no)
+		(at 125.73 57.658 0)
+		(effects
+			(font
+				(face "Calibri")
+				(size 2 2)
+				(bold yes)
+				(color 255 126 0 1)
+			)
+		)
+		(uuid "53465996-c454-4e11-9f5e-2ee20d95983e")
+	)
+	(text "fan"
+		(exclude_from_sim no)
+		(at 126.238 40.894 0)
+		(effects
+			(font
+				(face "Calibri")
+				(size 2 2)
+				(bold yes)
+			)
+		)
+		(uuid "b007f626-fe1a-42d5-bc76-cfd34f1689ad")
+	)
+	(text "bus"
+		(exclude_from_sim no)
+		(at 68.58 57.658 0)
+		(effects
+			(font
+				(face "Calibri")
+				(size 2 2)
+				(bold yes)
+				(color 255 126 0 1)
+			)
+		)
+		(uuid "ba648232-db38-4d6e-850a-772fa88251d9")
+	)
+	(text "ARGB"
+		(exclude_from_sim no)
+		(at 125.73 50.292 0)
+		(effects
+			(font
+				(face "Calibri")
+				(size 2 2)
+				(bold yes)
+				(color 67 171 0 1)
+			)
+		)
+		(uuid "ddd4312b-cd6f-43e8-a155-73ba170987d4")
+	)
+	(text "fan"
+		(exclude_from_sim no)
+		(at 69.088 40.894 0)
+		(effects
+			(font
+				(face "Calibri")
+				(size 2 2)
+				(bold yes)
+			)
+		)
+		(uuid "f3117576-662e-4809-98f7-321b491d031e")
+	)
+	(polyline
+		(pts
+			(xy 73.66 36.83) (xy 73.66 44.45)
+		)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(uuid "04837d25-3a73-48eb-9ab5-1bc9538e28d9")
+	)
+	(polyline
+		(pts
+			(xy 73.66 54.61) (xy 73.66 59.69)
+		)
+		(stroke
+			(width 1)
+			(type default)
+			(color 255 126 0 1)
+		)
+		(uuid "159c4569-6233-40ce-af1f-815f73f27acd")
+	)
+	(polyline
+		(pts
+			(xy 120.65 46.99) (xy 120.65 52.07)
+		)
+		(stroke
+			(width 1)
+			(type default)
+			(color 67 171 0 1)
+		)
+		(uuid "2c0af464-54fb-4532-927d-88fd9715d3d4")
+	)
+	(polyline
+		(pts
+			(xy 120.65 36.83) (xy 120.65 44.45)
+		)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(uuid "70e4c46b-1740-4a66-af67-edcb4adaadb0")
+	)
+	(polyline
+		(pts
+			(xy 73.66 46.99) (xy 73.66 52.07)
+		)
+		(stroke
+			(width 1)
+			(type default)
+			(color 67 171 0 1)
+		)
+		(uuid "773456a0-b80b-4021-a864-acd50f87ca78")
+	)
+	(polyline
+		(pts
+			(xy 63.5 36.83) (xy 63.5 44.45)
+		)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(uuid "7cc20101-0363-4ad8-8a73-c55fc04ee988")
+	)
+	(polyline
+		(pts
+			(xy 63.5 46.99) (xy 63.5 52.07)
+		)
+		(stroke
+			(width 1)
+			(type default)
+			(color 67 171 0 1)
+		)
+		(uuid "9776e1d3-ef48-4d07-b63e-a4401698f78b")
+	)
+	(polyline
+		(pts
+			(xy 120.65 54.61) (xy 120.65 59.69)
+		)
+		(stroke
+			(width 1)
+			(type default)
+			(color 255 126 0 1)
+		)
+		(uuid "cbc7e5e5-a108-4b8c-abf9-56ca2ee3d454")
+	)
+	(polyline
+		(pts
+			(xy 63.5 54.61) (xy 63.5 59.69)
+		)
+		(stroke
+			(width 1)
+			(type default)
+			(color 255 126 0 1)
+		)
+		(uuid "e2feccd4-93e0-4706-aad9-e3cb9ae38b54")
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x10_Pin")
+		(at 60.96 46.99 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3f2edd3d-5236-4408-8c35-0bdba3ccbae0")
+		(property "Reference" "J1m1"
+			(at 61.214 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x10_Pin"
+			(at 60.325 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical"
+			(at 60.96 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6025/302-S.pdf"
+			(at 60.96 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x10, script generated"
+			(at 60.96 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier link" "https://www.digikey.de/en/products/detail/on-shore-technology-inc/302-S101/2178422"
+			(at 60.96 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "44efa442-db57-43c0-b379-aa9d220f764c")
+		)
+		(pin "4"
+			(uuid "4ed73d6e-4b5c-409a-8095-76780f32614e")
+		)
+		(pin "6"
+			(uuid "7d46901f-f9eb-42db-99ef-56556d573e7d")
+		)
+		(pin "3"
+			(uuid "13d44278-37e4-42f8-a241-6d32474c1919")
+		)
+		(pin "8"
+			(uuid "79fc2574-9dcf-405c-8388-d784ac7a192f")
+		)
+		(pin "10"
+			(uuid "18e95ed1-dfce-40b7-bd93-1115a5f683d5")
+		)
+		(pin "5"
+			(uuid "ccee601c-1d25-4943-91be-06c59b96e2f9")
+		)
+		(pin "9"
+			(uuid "b760f9ff-80fe-4483-aa28-6205cd26b253")
+		)
+		(pin "7"
+			(uuid "f5d8f642-318d-43e4-b3d7-5a25a9c93e1f")
+		)
+		(pin "2"
+			(uuid "08f33660-f479-4f8b-84be-2139bafe0a05")
+		)
+		(instances
+			(project "convecta"
+				(path "/cf381ae4-9724-4729-afae-7d259ff06f70"
+					(reference "J1m1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x10_Pin")
+		(at 76.2 46.99 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "836856c9-194d-4d58-ac3e-312b393d8604")
+		(property "Reference" "J1e1"
+			(at 77.978 34.036 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x10_Pin"
+			(at 83.566 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical"
+			(at 76.2 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6025/302-S.pdf"
+			(at 76.2 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x10, script generated"
+			(at 76.2 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier link" "https://www.digikey.de/en/products/detail/on-shore-technology-inc/302-S101/2178422"
+			(at 76.2 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "112506fb-c703-4d1c-babf-a78288cad8d2")
+		)
+		(pin "4"
+			(uuid "d62d675f-19ac-48c0-8595-ecfce0cd4e34")
+		)
+		(pin "6"
+			(uuid "1f984429-5d6d-4018-b29f-1a996f7581d4")
+		)
+		(pin "3"
+			(uuid "a3efd4ae-3d6f-4040-abc7-6dbbb431dbfa")
+		)
+		(pin "8"
+			(uuid "be7adf44-e6ba-4175-950c-2e6b2de86c7b")
+		)
+		(pin "10"
+			(uuid "cf27a9bd-a26f-42c9-890e-9c200cb9e2cf")
+		)
+		(pin "5"
+			(uuid "ba8a021b-8b86-45e2-ba12-56618301ea8a")
+		)
+		(pin "9"
+			(uuid "35643e75-d855-4019-a9a5-ca8462e03dec")
+		)
+		(pin "7"
+			(uuid "08d851b4-7ce3-4e2d-aad3-a3737a5bb17e")
+		)
+		(pin "2"
+			(uuid "0e12f988-11ff-4875-b655-a594cc10c074")
+		)
+		(instances
+			(project "convecta"
+				(path "/cf381ae4-9724-4729-afae-7d259ff06f70"
+					(reference "J1e1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x10_Pin")
+		(at 118.11 46.99 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "be1b8d6f-b384-4d57-bb00-1addfd06b0b2")
+		(property "Reference" "J1e2"
+			(at 118.364 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x10_Pin"
+			(at 117.475 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical"
+			(at 118.11 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6025/302-S.pdf"
+			(at 118.11 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x10, script generated"
+			(at 118.11 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier link" "https://www.digikey.de/en/products/detail/on-shore-technology-inc/302-S101/2178422"
+			(at 118.11 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0ce44089-a932-4523-9b88-a0d257754fd2")
+		)
+		(pin "4"
+			(uuid "49546477-76dd-458c-b227-b2cd1ff470ed")
+		)
+		(pin "6"
+			(uuid "209e4ebf-7861-4e27-8652-e14c227fea73")
+		)
+		(pin "3"
+			(uuid "fe594151-f602-4577-84f7-faa5c1576bc4")
+		)
+		(pin "8"
+			(uuid "882bf6e1-e1e9-4f9a-ad22-e37d60364daf")
+		)
+		(pin "10"
+			(uuid "b0e0ea13-fb63-457b-85f5-3f1b8b0a0322")
+		)
+		(pin "5"
+			(uuid "7e2d8dc9-6c46-4511-84ad-dbf37711560a")
+		)
+		(pin "9"
+			(uuid "801bd307-2794-4b7d-96be-56dfde32417d")
+		)
+		(pin "7"
+			(uuid "3ef54a33-b268-4d94-a41d-3c19460b55ca")
+		)
+		(pin "2"
+			(uuid "e67d7ff0-8cbe-45e2-9713-2e3451d1b567")
+		)
+		(instances
+			(project "convecta"
+				(path "/cf381ae4-9724-4729-afae-7d259ff06f70"
+					(reference "J1e2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 13.97 31.75)
+		(size 41.91 31.75)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "3e350df3-5498-4bfb-bd9b-9ee1e8d32dc8")
+		(property "Sheetname" "convecta_mcu.sch"
+			(at 13.97 31.0384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "convecta_mcu.kicad_sch"
+			(at 13.97 64.0846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BUS_DQm" bidirectional
+			(at 55.88 59.69 0)
+			(uuid "5c27d702-b0c0-484b-a8b5-279dda17b428")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GNDm3" passive
+			(at 55.88 57.15 0)
+			(uuid "47969f5e-da2f-4d57-82b2-4a5a9ccb8a7b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWMm" output
+			(at 55.88 44.45 0)
+			(uuid "b80763c3-5150-4263-966f-d26a535320a0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VCC_3V3m" passive
+			(at 55.88 54.61 0)
+			(uuid "47312467-143e-49ab-b8de-5a83c4ecf039")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VCC_5Vm" passive
+			(at 55.88 46.99 0)
+			(uuid "e66d4510-5b3d-4bd4-a1c8-e2d2399ed2f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VCC_12Vm" passive
+			(at 55.88 39.37 0)
+			(uuid "8e5bb17b-c39c-4d3f-90c8-2f9719229324")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D_ARGB_5Vm" output
+			(at 55.88 49.53 0)
+			(uuid "09dc212c-7d84-4bdb-b333-1bac7bd3c741")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GNDm1" passive
+			(at 55.88 36.83 0)
+			(uuid "b8e9781b-c0d1-404b-8a77-8f0567837240")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GNDm2" passive
+			(at 55.88 52.07 0)
+			(uuid "6a850cb1-ab55-45cd-b1ef-cbf4bb6e14c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "convecta"
+				(path "/cf381ae4-9724-4729-afae-7d259ff06f70"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 81.28 31.75)
+		(size 31.75 31.75)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "5190a929-603d-4d20-8b4d-f98a5418cac7")
+		(property "Sheetname" "convecta_expand.sch"
+			(at 81.28 31.0384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "convecta_expand.kicad_sch"
+			(at 81.28 64.0846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BUS_DQe1" bidirectional
+			(at 81.28 59.69 180)
+			(uuid "e910f6d5-3825-4494-bd37-845ccad7b3fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BUS_DQe2" bidirectional
+			(at 113.03 59.69 0)
+			(uuid "ca5358f0-d4ce-4b3d-b6bf-40e6dfca6c05")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D_ARGB_5Ve1" output
+			(at 81.28 46.99 180)
+			(uuid "7db39fdc-3ee8-4148-8045-e2cd1d0eb848")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D_ARGB_5Ve2" output
+			(at 113.03 46.99 0)
+			(uuid "1e81bd76-0e74-4faa-9905-300378e7423f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GNDe1_1" passive
+			(at 81.28 36.83 180)
+			(uuid "298c1bd4-4776-4e88-9375-4c20c4ef60e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GNDe1_2" passive
+			(at 81.28 52.07 180)
+			(uuid "7a45c5c5-2acb-4e61-86a2-846fde1caba1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GNDe1_3" passive
+			(at 81.28 57.15 180)
+			(uuid "7b2e4306-7c20-456b-80a7-b8862e456045")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GNDe2_1" passive
+			(at 113.03 36.83 0)
+			(uuid "5df8ca21-337c-4875-8e21-d230099e585d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GNDe2_2" passive
+			(at 113.03 52.07 0)
+			(uuid "23cfd2dc-19b6-4687-b6fa-f16967e45ce9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GNDe2_3" passive
+			(at 113.03 57.15 0)
+			(uuid "6161b0a0-bae1-49f0-87f5-5e860de83785")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWMe1" output
+			(at 81.28 44.45 180)
+			(uuid "eeb23949-ad39-457e-81e2-4ff915d952d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWMe2" output
+			(at 113.03 44.45 0)
+			(uuid "45224cba-5022-4a3b-95c4-ed12dcb6e4bd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VCC_3.3Ve1" passive
+			(at 81.28 54.61 180)
+			(uuid "662f6f3e-b312-4224-a68c-6783f97b7320")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VCC_3.3Ve2" passive
+			(at 113.03 54.61 0)
+			(uuid "0c84b036-f401-4f15-a0d4-916afea87d0a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VCC_5Ve1" passive
+			(at 81.28 49.53 180)
+			(uuid "90d7f167-bb94-4509-a95b-ff61182ac48b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VCC_5Ve2" passive
+			(at 113.03 49.53 0)
+			(uuid "008b791a-cabb-43cc-8919-373dfdd502e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VCC_12Ve1" passive
+			(at 81.28 39.37 180)
+			(uuid "5285bead-efb7-4f2c-b52e-48872b20b66c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VCC_12Ve2" passive
+			(at 113.03 39.37 0)
+			(uuid "c1ff8e69-ee81-4130-8296-0aca49ba8254")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "convecta"
+				(path "/cf381ae4-9724-4729-afae-7d259ff06f70"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
